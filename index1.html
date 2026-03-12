@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <input type="text" id="inputBox" placeholder="Type something..." />
+
+    <script>
+        const input = document.getElementById("inputBox");
+
+        input.addEventListener("keydown", function(event){
+            alert(event.key)
+        })
+    </script> -->
+
+    <!-- <input type="text" id="searchBox" placeholder="search products" />
+    <p id="result"></p>
+
+    <script>
+        const searchBox=document.getElementById("searchBox");
+        const result = document.getElementById('result');
+
+        searchBox.addEventListener("keyup", function(){
+            const value = searchBox.value;
+
+            // display the live result
+            result.textContent = "Searching for: "+value;
+
+        })
+    </script> -->
+
+    <input type="text" id="username" placeholder="max 10 char" />
+    <p id="msg"></p>
+
+    <script>
+        const username = document.getElementById("username");
+        const msg = document.getElementById("msg");
+
+        username.addEventListener("keydown", function(event){
+            if(username.value.length >=10){
+                event.preventDefault(); //it will stop the default behaviour
+                msg.textContent = "only maximum 10 char";
+                msg.style.color = "red"
+            }
+        })
+    </script>
+</body>
+</html>

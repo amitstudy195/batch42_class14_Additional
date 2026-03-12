@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="registerForm">
+        <input type="text" id="name" placeholder="Enter the name"><br><br>
+        <input type="text" id="email" placeholder="Enter the email"><br><br>
+        <button type="submit">Register</button>
+        <br><br>
+
+        <select id="phones">
+            <option value="">Select mobile</option>
+            <option value="oppo">OPPO</option>
+            <option value="vivo">Vivo</option>
+            <option value="apple">Apple</option>
+        </select>
+</form>
+
+
+<script>
+    //ex1
+
+    const form = document.getElementById("registerForm")
+    const name = document.getElementById("name")
+    const email = document.getElementById("email")
+
+    name.addEventListener("focus", function(){
+        name.style.border="15px solid orange"
+    })
+    email.addEventListener("blur", function(){
+        if(email.value===""){
+            alert("email is required")
+        }
+    })
+    form.addEventListener("submit", function(event){
+        event.preventDefault();
+        alert("Registration successful")
+    })
+    
+
+    //ex2
+    const mobile = document.getElementById("phones");
+    mobile.addEventListener("change",function(){
+        alert("selected " + mobile.value)
+    })
+</script>
+</body>
+</html>
